@@ -1,0 +1,21 @@
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" version="4.0">
+  <!-- optional db test servlet -->
+  <servlet>
+    <servlet-name>dbTest</servlet-name>
+    <servlet-class>com.example.employeemgmt.controller.DbTestServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>dbTest</servlet-name>
+    <url-pattern>/dbtest</url-pattern>
+  </servlet-mapping>
+
+  <!-- REST API servlet -->
+  <servlet>
+    <servlet-name>EmployeeApiServlet</servlet-name>
+    <servlet-class>com.example.employeemgmt.controller.EmployeeApiServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>EmployeeApiServlet</servlet-name>
+    <url-pattern>/api/employees/*</url-pattern>
+  </servlet-mapping>
+</web-app>
